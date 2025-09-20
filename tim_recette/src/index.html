@@ -1,0 +1,105 @@
+{% include '_partials/_header.html' %}
+<header class="header">
+    <div class="wrapper">
+        <a href="index.html" class="logo">
+            <svg class="icon icon--md icon--stroke">
+                <use xlink:href="#icon-logo"></use>
+            </svg>
+            tim recette
+        </a>
+        <nav>
+            <ul class="nav__menu">
+                <li><a href="archive.html">Recettes</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<section class="hero">
+    <div class="hero__media">
+        <img src="assets/images/hero.jpg" alt="" />
+    </div>
+    <div class="hero__content">
+        <div class="wrapper">
+            <h1>Des recettes faciles, gourmandes et créatives</h1>
+            <a href="#" class="btn">get_field(cta_texte)</a>
+        </div>
+    </div>
+</section>
+
+<section class="favorite section">
+    <div class="wrapper">
+        <h1>Mes Favorites</h1>
+        <div class="fav_recettes">
+            <a href="single.html" class="recette_fav">
+                <div class="recette__media">get_field("img_cover")</div>
+                <div class="recette__content">
+                    <h1>the_title</h1>
+                    <p>get_field("recipe_description")</p>
+                </div>
+            </a>
+            <a class="recette_fav">
+                <div class="recette__media">get_field("img_cover")</div>
+                <div class="recette__content">
+                    <h1>the_title</h1>
+                    <p>get_field("recipe_description")</p>
+                </div>
+            </a>
+            <a class="recette_fav">
+                <div class="recette__media">get_field("img_cover")</div>
+                <div class="recette__content">
+                    <h1>the_title</h1>
+                    <p>get_field("recipe_description")</p>
+                </div>
+            </a>
+        </div>
+    </div>
+</section>
+
+<footer class="footer section-small">
+    <div class="wrapper">
+        <a href="#" class="logo">
+            <svg class="icon icon--md icon--stroke">
+                <use xlink:href="#icon-logo"></use>
+            </svg>
+            tim recette
+        </a>
+
+        <nav>
+            <ul class="nav">
+                <li>
+                    <a href="#" class="reseau">
+                        <svg class="icon icon--lg">
+                            <use xlink:href="#icon-instagram"></use>
+                        </svg>
+                    </a>
+                </li>
+                <li>
+                    <a href="#" class="reseau">
+                        <svg class="icon icon--lg">
+                            <use xlink:href="#icon-facebook"></use>
+                        </svg>
+                    </a>
+                </li>
+                <li>
+                    <a href="#" class="reseau">
+                        <svg class="icon icon--lg">
+                            <use xlink:href="#icon-twitter"></use>
+                        </svg>
+                    </a>
+                </li>
+                <li>
+                    <a href="#" class="reseau">
+                        <svg class="icon icon--lg">
+                            <use xlink:href="#icon-youtube"></use>
+                        </svg>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+        <p class="copyright">Tous droits réservés © 2025 tim canada. Page Options</p>
+    </div>
+</footer>
+
+{% include '_partials/_footer.html' %}

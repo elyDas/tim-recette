@@ -1,0 +1,37 @@
+.hero {
+    position: relative;
+    height: 85vh;
+
+    .hero__media {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            opacity: 0.5;
+        }
+    }
+    .hero__content {
+        width: 100%;
+        height: 100%;
+        position: relative;
+        z-index: 1;
+        .wrapper {
+            width: 100%;
+            height: 100%;
+            display: flex;
+            gap: var(--spacing-xs);
+            flex-direction: column;
+            align-items: flex-end;
+            justify-content: center;
+        }
+    }
+}
+.hero__small {
+    height: 45vh;
+}

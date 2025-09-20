@@ -1,0 +1,36 @@
+.archive {
+    .wrapper {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: var(--spacing-lg);
+    }
+    .fiches {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: var(--spacing-md);
+        .categorie {
+            margin: 5px 0;
+        }
+    }
+
+    .fiche_recette {
+        background-color: var(--color-white);
+        color: var(--color-black);
+        border-radius: 35px;
+        padding: 24px;
+        transition: all 0.2s $ease-in-expo;
+        &:hover {
+            background-color: var(--color-primary);
+            color: var(--color-white);
+        }
+        .fiche__media {
+            img {
+                border-radius: 17.5px;
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+            }
+        }
+    }
+}

@@ -1,0 +1,65 @@
+{% include '_partials/_header.html' %}
+
+<header class="header">
+    <div class="wrapper">
+        <a href="index.html" class="logo">
+            <svg class="icon icon--md icon--stroke">
+                <use xlink:href="#icon-logo"></use>
+            </svg>
+            tim recette
+        </a>
+        <nav>
+            <ul class="nav">
+                <li><a href="archive.html">Recettes</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<section class="single section">
+    <div class="wrapper">
+        <div class="recette__texte">
+            <div class="info_recette">
+                <div class="info__pratique">
+                    <div class="info__display">
+                        <h4>Temps de cuisson</h4>
+                        <svg class="icon icon--lg">
+                            <use href="#icon-timer"></use>
+                        </svg>
+                        <h3>70mim</h3>
+                    </div>
+                    <div class="info__display">
+                        <h4>Nombre de portion</h4>
+                        <svg class="icon icon--lg">
+                            <use href="#icon-portion"></use>
+                        </svg>
+                        <h3>6</h3>
+                    </div>
+                </div>
+                <div class="line"></div>
+                <div class="info__tips">get_field('tip_list')</div>
+            </div>
+            <div class="recette_steps">the_content()</div>
+        </div>
+        <div class="recette_carousel">
+            <div class="swiper" data-component="Carousel" data-loop>
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <div class="slide__media">
+                            <img src="assets/images/hero.jpg" alt="" />
+                        </div>
+                        <div class="slide__content">
+                            <h2>Hellooo</h2>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">Slide 2</div>
+                    <div class="swiper-slide">Slide 3</div>
+                </div>
+                <div class="swiper-pagination"></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+{% include '_partials/_footer.html' %}

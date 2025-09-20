@@ -1,0 +1,89 @@
+.single {
+    .recette__texte {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: var(--spacing-lg);
+        .line {
+            border: 2px solid var(--color-bg-primary);
+            border-radius: 2px;
+            opacity: 0.5;
+        }
+    }
+    .description {
+        margin: 80px 0;
+    }
+    .info_recette {
+        display: flex;
+        flex-direction: column;
+        gap: var(--spacing-md);
+    }
+    .info__pratique {
+        display: flex;
+        justify-content: space-around;
+        .info__display {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: var(--spacing-sm);
+        }
+    }
+
+    .recette_carousel {
+        margin-top: 80px;
+    }
+    .swiper-pagination {
+        --swiper-pagination-bullet-size: 24px;
+        --swiper-pagination-bullet-width: 24px;
+        --swiper-pagination-bullet-inactive-color: var(--color-black);
+
+        --swiper-pagination-bullet-inactive-opacity: 0.5;
+    }
+    .swiper-pagination-bullet-active {
+        background-color: var(--color-primary);
+    }
+    .recette_steps {
+        ol {
+            display: flex;
+            flex-direction: column;
+            gap: var(--spacing-sm);
+            p {
+                margin: 0;
+            }
+        }
+    }
+    .swiper-slide {
+        aspect-ratio: 16 / 9;
+        position: relative;
+    }
+    .slide__media {
+        position: relative;
+        width: 100%;
+        height: 100%;
+
+        img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+    }
+    .slide__content {
+        z-index: 5;
+        position: absolute;
+        background-color: rgba(0, 0, 0, 0.4);
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-end;
+        justify-content: center;
+        h2 {
+            margin-right: 80px;
+        }
+    }
+    .heart {
+        font-size: 5em;
+    }
+}

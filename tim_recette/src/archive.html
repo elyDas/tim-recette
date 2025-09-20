@@ -1,0 +1,56 @@
+{% include '_partials/_header.html' %}
+
+<header class="header">
+    <div class="wrapper">
+        <a href="index.html" class="logo">
+            <svg class="icon icon--md icon--stroke">
+                <use xlink:href="#icon-logo"></use>
+            </svg>
+            tim recette
+        </a>
+        <nav>
+            <ul class="nav">
+                <li><a href="archive.html">Recettes</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<section class="archive section">
+    <div class="wrapper">
+        <h1>the_title()</h1>
+        <div class="fiches">
+            <a href="" class="fiche_recette">
+                <div class="fiche__media">get_field("img_cover")</div>
+                <div class="fiche__content">
+                    <h1>the_title()</h1>
+                    <p>get_field(recipe_description)</p>
+                </div>
+            </a>
+            <a href="" class="fiche_recette">
+                <div class="fiche__media">get_field("img_cover")</div>
+                <div class="fiche__content">
+                    <h1>the_title()</h1>
+                    <p>get_field(recipe_description)</p>
+                </div>
+            </a>
+            <a href="" class="fiche_recette">
+                <div class="fiche__media">get_field("img_cover")</div>
+                <div class="fiche__content">
+                    <h1>the_title()</h1>
+                    <p>get_field(recipe_description)</p>
+                </div>
+            </a>
+            <a href="" class="fiche_recette">
+                <div class="fiche__media">get_field("img_cover")</div>
+                <div class="fiche__content">
+                    <h1>the_title()</h1>
+                    <p>get_field(recipe_description)</p>
+                </div>
+            </a>
+        </div>
+    </div>
+</section>
+
+{% include '_partials/_footer.html' %}

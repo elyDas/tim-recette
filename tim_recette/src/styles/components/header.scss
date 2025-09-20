@@ -1,0 +1,24 @@
+.header {
+    .wrapper {
+        display: flex;
+        justify-content: space-between;
+        padding: 20px 0;
+    }
+    .nav__menu {
+        list-style: none;
+        display: flex;
+        gap: var(--spacing-sm);
+        padding: 0;
+    }
+}
+.logo {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-xs);
+    font-size: #{typo(24px, 40px)};
+    font-weight: 900;
+    font-family: var(--font-primary);
+    .icon {
+        fill: transparent;
+    }
+}
